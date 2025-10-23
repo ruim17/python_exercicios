@@ -1,0 +1,16 @@
+print("--------------------")
+print("Escola Javali Cansado")
+print("--------------------")
+nota1 = int(input("Primeira Nota:"))
+nota2 = int(input("Segunda Nota:"))
+
+
+media =float((nota1+nota2)/2) 
+print(" A média é {}" .format(media))
+print("--------------------")
+
+if media <= 9 :
+    print("Aluno reprovado")
+
+else:
+    print("Aluno aprovado")
